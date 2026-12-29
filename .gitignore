@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Java
+out/
+build/
+.gradle/
+*.class
+
+# Node
+node_modules/
+dist/
+
+# Secret
+.env
+.env.*
+!.env.example
